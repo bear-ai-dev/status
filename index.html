@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="refresh" content="300">
+<title>Specific Labs status</title>
+<link rel="icon" href="data:,">
+<style>
+:root {
+  color-scheme: light dark;
+  --bg: #ffffff;
+  --fg: #15171a;
+  --muted: #5c636e;
+  --line: #e4e6ea;
+  --up: #0f7b3e;
+  --up-bg: #e9f6ee;
+  --down: #b3261e;
+  --down-bg: #fcebea;
+  --stale: #7a5200;
+  --stale-bg: #fdf3dc;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f1115;
+    --fg: #e9ebee;
+    --muted: #9aa2ad;
+    --line: #262a31;
+    --up: #5cd08b;
+    --up-bg: #10261a;
+    --down: #ff8a80;
+    --down-bg: #2e1513;
+    --stale: #f0c36d;
+    --stale-bg: #2a2211;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: 40px 16px 56px; }
+h1 { margin: 0; font-size: 1.6rem; line-height: 1.25; }
+h2 { margin: 40px 0 8px; font-size: 1.15rem; }
+h3 { margin: 20px 0 4px; font-size: 1rem; }
+p { margin: 6px 0; }
+a { color: inherit; text-underline-offset: 2px; }
+ul { margin: 4px 0; padding-left: 20px; }
+.muted { color: var(--muted); }
+.banner { margin: 24px 0 0; padding: 14px 16px; border-radius: 8px; font-weight: 600; }
+.banner.up { background: var(--up-bg); color: var(--up); }
+.banner.down { background: var(--down-bg); color: var(--down); }
+.banner.stale { background: var(--stale-bg); color: var(--stale); }
+.scroll { margin-top: 16px; overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+th, td { padding: 10px 8px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+thead th { padding-top: 4px; padding-bottom: 4px; color: var(--muted); font-size: 0.8rem; font-weight: 600; vertical-align: bottom; }
+tbody th { font-weight: 500; }
+td.up strong { color: var(--up); }
+td.down strong { color: var(--down); }
+td span { display: block; font-size: 0.8rem; }
+footer { margin-top: 40px; font-size: 0.85rem; }
+@media (max-width: 560px) {
+  main { padding-top: 24px; }
+  thead { display: none; }
+  table, tbody { display: block; }
+  tbody tr { display: flex; flex-wrap: wrap; gap: 2px 16px; padding: 12px 0; border-bottom: 1px solid var(--line); }
+  tbody th, tbody td { padding: 0; border: 0; }
+  tbody th, tbody td:nth-child(2) { flex-basis: 100%; }
+  td span { display: inline; margin-left: 8px; }
+  td[data-label]::before { content: attr(data-label) " "; color: var(--muted); font-size: 0.85rem; }
+}
+</style>
+</head>
+<body>
+<main>
+<h1>Specific Labs status</h1>
+<p class="muted">Automatic checks of our public sites every 15 minutes. Updated 2026-12-01 09:13 UTC.</p>
+<p class="banner up">All systems operational</p>
+<p id="stale" class="banner stale" hidden>No check has run since 2026-12-01 09:13 UTC, so this page may be out of date.</p>
+<div class="scroll">
+<table>
+<thead>
+<tr><th scope="col" rowspan="2">Service</th><th scope="col" rowspan="2">Status</th><th scope="col" rowspan="2">Last check</th><th scope="colgroup" colspan="2">Uptime</th></tr>
+<tr><th scope="col">24 h</th><th scope="col">7 d</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row"><a href="https://usespecific.com/">Specific Marketplace</a></th><td class="up"><strong>Up</strong><span class="muted">HTTP 200, 387 ms</span></td><td data-label="Last check">2026-12-01 09:13 UTC</td><td data-label="24 h uptime">100.00%</td><td data-label="7 d uptime">100.00%</td></tr>
+<tr><th scope="row"><a href="https://lemoncode.ai/">Lemon Code website</a></th><td class="up"><strong>Up</strong><span class="muted">HTTP 200, 363 ms</span></td><td data-label="Last check">2026-12-01 09:13 UTC</td><td data-label="24 h uptime">100.00%</td><td data-label="7 d uptime">100.00%</td></tr>
+<tr><th scope="row"><a href="https://lemoncode.ai/docs">Lemon Code docs</a></th><td class="up"><strong>Up</strong><span class="muted">HTTP 200, 190 ms</span></td><td data-label="Last check">2026-12-01 09:13 UTC</td><td data-label="24 h uptime">100.00%</td><td data-label="7 d uptime">100.00%</td></tr>
+<tr><th scope="row"><a href="https://withspecific.com/">Specific Labs website</a></th><td class="up"><strong>Up</strong><span class="muted">HTTP 200, 228 ms</span></td><td data-label="Last check">2026-12-01 09:13 UTC</td><td data-label="24 h uptime">100.00%</td><td data-label="7 d uptime">100.00%</td></tr>
+</tbody>
+</table>
+</div>
+<h2>Incidents</h2>
+<p class="muted">No incidents reported.</p>
+<footer class="muted">
+<p>Up means the site answered with an HTTP 2xx status within 20 seconds. Uptime is the share of checks in that period that were up.</p>
+<p>Check results for the last 30 days: <a href="data/history.json">history.json</a>. How this page works: <a href="https://github.com/bear-ai-dev/status">github.com/bear-ai-dev/status</a>.</p>
+</footer>
+</main>
+<script>
+if (Date.now() - Date.parse("2026-12-01T09:13:56Z") > 2 * 60 * 60 * 1000) document.getElementById("stale").hidden = false;
+</script>
+</body>
+</html>
