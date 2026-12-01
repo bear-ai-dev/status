@@ -1,7 +1,8 @@
 # Specific Labs status
 
-The public status page for Specific Labs services, published with GitHub Pages at
-https://bear-ai-dev.github.io/status/.
+The public status page for Specific Labs services, published at
+https://status.withspecific.com (hosted on Vercel; a copy is also served by GitHub Pages at
+https://bear-ai-dev.github.io/status/).
 
 ## What it monitors
 
