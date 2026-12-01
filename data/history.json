@@ -122,5 +122,9 @@
 {"time": "2026-12-01T17:33:11Z", "url": "https://usespecific.com/", "status": 200, "ms": 401},
 {"time": "2026-12-01T17:33:11Z", "url": "https://lemoncode.ai/", "status": 200, "ms": 194},
 {"time": "2026-12-01T17:33:11Z", "url": "https://lemoncode.ai/docs", "status": 200, "ms": 178},
-{"time": "2026-12-01T17:33:11Z", "url": "https://withspecific.com/", "status": 200, "ms": 154}
+{"time": "2026-12-01T17:33:11Z", "url": "https://withspecific.com/", "status": 200, "ms": 154},
+{"time": "2026-12-01T17:44:57Z", "url": "https://usespecific.com/", "status": 200, "ms": 170},
+{"time": "2026-12-01T17:44:57Z", "url": "https://lemoncode.ai/", "status": 200, "ms": 174},
+{"time": "2026-12-01T17:44:57Z", "url": "https://lemoncode.ai/docs", "status": 200, "ms": 59},
+{"time": "2026-12-01T17:44:57Z", "url": "https://withspecific.com/", "status": 200, "ms": 138}
 ]
