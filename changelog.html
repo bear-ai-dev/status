@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Specific Labs changelog</title>
+<meta name="description" content="New features, improvements and fixes in Specific Marketplace and Lemon Code, with the date each one reached production.">
+<link rel="canonical" href="https://status.withspecific.com/changelog.html">
+<link rel="icon" href="data:,">
+<style>
+:root {
+  color-scheme: light dark;
+  --bg: #ffffff;
+  --fg: #15171a;
+  --muted: #5c636e;
+  --line: #e4e6ea;
+  --lemon: #6b4a00;
+  --lemon-bg: #fdf3dc;
+  --market: #8f3600;
+  --market-bg: #fdeee3;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f1115;
+    --fg: #e9ebee;
+    --muted: #9aa2ad;
+    --line: #262a31;
+    --lemon: #f0c36d;
+    --lemon-bg: #2a2211;
+    --market: #ffb27a;
+    --market-bg: #2e1c10;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: 40px 16px 56px; }
+nav { font-size: 0.9rem; }
+h1 { margin: 16px 0 0; font-size: 1.6rem; line-height: 1.25; }
+h2 { margin: 36px 0 4px; padding-bottom: 6px; border-bottom: 1px solid var(--line); font-size: 1.05rem; }
+p { margin: 6px 0; }
+a { color: inherit; text-underline-offset: 2px; }
+.muted { color: var(--muted); }
+.lead { margin-top: 12px; }
+ul.entries { list-style: none; margin: 0; padding: 0; }
+ul.entries li { padding: 10px 0; border-bottom: 1px solid var(--line); }
+ul.entries li:last-child { border-bottom: 0; }
+.tag { display: inline-block; margin-right: 6px; padding: 1px 8px; border-radius: 999px; font-size: 0.75rem; font-weight: 600; white-space: nowrap; vertical-align: 1px; }
+.tag.lemon { background: var(--lemon-bg); color: var(--lemon); }
+.tag.market { background: var(--market-bg); color: var(--market); }
+footer { margin-top: 40px; font-size: 0.85rem; }
+@media (max-width: 560px) {
+  main { padding-top: 24px; }
+}
+</style>
+</head>
+<body>
+<main>
+<nav class="muted"><a href="./">Status</a> · <span aria-current="page">Changelog</span></nav>
+<h1>Specific Labs changelog</h1>
+<p class="lead">New features, improvements and fixes in <a href="https://usespecific.com/">Specific Marketplace</a> and <a href="https://lemoncode.ai/">Lemon Code</a>, newest first.</p>
+<p class="muted">Each date is the day (UTC) the change reached production: the live website or web app, or a published Mac or Windows release. For outages and maintenance, see the <a href="./">status page</a>. Questions about a change: <a href="mailto:support@withspecific.com">support@withspecific.com</a> for Specific Marketplace, <a href="mailto:hello@lemoncode.ai">hello@lemoncode.ai</a> for Lemon Code.</p>
+<section aria-labelledby="d-2026-11-30">
+<h2 id="d-2026-11-30">30 November 2026</h2>
+<ul class="entries">
+<li><span class="tag lemon">Lemon Code</span> Windows app: the installer is now signed, starting with version 0.1.61. Version 0.1.62 followed the same day.</li>
+<li><span class="tag lemon">Lemon Code</span> Windows app: installing WSL works on more PCs. If a setup step times out, the app now says which step it was waiting for and shows its progress.</li>
+<li><span class="tag lemon">Lemon Code</span> Windows app: the local engine recovers when part of its setup is missing, waits longer between failed starts, and tells you when it cannot reach Lemon Code.</li>
+<li><span class="tag lemon">Lemon Code</span> The download page now says the Windows installer is signed, and tells you what to do if Windows SmartScreen asks you to confirm.</li>
+<li><span class="tag lemon">Lemon Code</span> When you come back to a cloud workspace whose engine has stopped, Lemon Code now restarts it straight away.</li>
+</ul>
+</section>
+<section aria-labelledby="d-2026-11-24">
+<h2 id="d-2026-11-24">24 November 2026</h2>
+<ul class="entries">
+<li><span class="tag lemon">Lemon Code</span> The GitHub connection prompt no longer has a Skip for now button.</li>
+</ul>
+</section>
+<section aria-labelledby="d-2026-11-19">
+<h2 id="d-2026-11-19">19 November 2026</h2>
+<ul class="entries">
+<li><span class="tag market">Specific Marketplace</span> You now need to sign in to a Specific account to apply for a job or send a form, such as a coding audit. Job listings stay public, and after you sign in you return to the listing you were on.</li>
+</ul>
+</section>
+<section aria-labelledby="d-2026-11-17">
+<h2 id="d-2026-11-17">17 November 2026</h2>
+<ul class="entries">
+<li><span class="tag lemon">Lemon Code</span> New Lemon for Science pages at lemoncode.ai/science, with sample experiment analyses that you can open in the app.</li>
+</ul>
+</section>
+<section aria-labelledby="d-2026-11-15">
+<h2 id="d-2026-11-15">15 November 2026</h2>
+<ul class="entries">
+<li><span class="tag lemon">Lemon Code</span> Cloud workspaces whose disk is nearly full are now backed up too, and the web app shows a Cloud disk almost full notice with a Free up space button.</li>
+<li><span class="tag lemon">Lemon Code</span> When the model thinks for a long time without writing anything, the agent no longer gives up after two minutes and starts the request again.</li>
+</ul>
+</section>
+<section aria-labelledby="d-2026-11-13">
+<h2 id="d-2026-11-13">13 November 2026</h2>
+<ul class="entries">
+<li><span class="tag lemon">Lemon Code</span> The chat now keeps up with the agent while it works: its text, steps and Thinking indicator update live.</li>
+<li><span class="tag lemon">Lemon Code</span> Mac app: if your ChatGPT plan does not include the model you picked, the app now tells you which model it is and lets you choose another.</li>
+<li><span class="tag lemon">Lemon Code</span> If a workspace start recovers by itself, you no longer see a failure screen.</li>
+</ul>
+</section>
+<section aria-labelledby="d-2026-11-06">
+<h2 id="d-2026-11-06">6 November 2026</h2>
+<ul class="entries">
+<li><span class="tag lemon">Lemon Code</span> You can skip the GitHub connection prompt and connect GitHub later from Connectors.</li>
+</ul>
+</section>
+<section aria-labelledby="d-2026-11-04">
+<h2 id="d-2026-11-04">4 November 2026</h2>
+<ul class="entries">
+<li><span class="tag lemon">Lemon Code</span> The welcome page for people who follow an invite link now offers the Windows early-access download (Windows 11, 64-bit, with WSL 2).</li>
+</ul>
+</section>
+<section aria-labelledby="d-2026-11-02">
+<h2 id="d-2026-11-02">2 November 2026</h2>
+<ul class="entries">
+<li><span class="tag market">Specific Marketplace</span> Fixed an error that could appear if you resized the page while its background image was loading.</li>
+</ul>
+</section>
+<section aria-labelledby="d-2026-11-01">
+<h2 id="d-2026-11-01">1 November 2026</h2>
+<ul class="entries">
+<li><span class="tag lemon">Lemon Code</span> In the web app, when a conversation has changed files and no repository is connected, a short line above the message box offers to connect GitHub and then push the work to a private repository.</li>
+<li><span class="tag lemon">Lemon Code</span> New Cyber mode: type /cyber in a conversation to ask the agent for a security sweep of your code. Short pages at lemoncode.ai/cyber explain it.</li>
+</ul>
+</section>
+<section aria-labelledby="d-2026-10-30">
+<h2 id="d-2026-10-30">30 October 2026</h2>
+<ul class="entries">
+<li><span class="tag lemon">Lemon Code</span> New guide at lemoncode.ai/docs: fix your first bug with Lemon Code, step by step.</li>
+</ul>
+</section>
+<section aria-labelledby="d-2026-10-29">
+<h2 id="d-2026-10-29">29 October 2026</h2>
+<ul class="entries">
+<li><span class="tag lemon">Lemon Code</span> Mac app: Get my Claude chats finds your Claude history for you. You can also import a ChatGPT export.</li>
+<li><span class="tag lemon">Lemon Code</span> The download page now says that the Windows app is in unsigned early access.</li>
+<li><span class="tag lemon">Lemon Code</span> You can import your saved Claude history and continue a conversation in Lemon Code, on the web or in the desktop app. A guide is at lemoncode.ai/import-claude.</li>
+</ul>
+</section>
+<section aria-labelledby="d-2026-10-23">
+<h2 id="d-2026-10-23">23 October 2026</h2>
+<ul class="entries">
+<li><span class="tag market">Specific Marketplace</span> The coding audit form now asks for your full name and, if you want, your company.</li>
+</ul>
+</section>
+<section aria-labelledby="d-2026-10-22">
+<h2 id="d-2026-10-22">22 October 2026</h2>
+<ul class="entries">
+<li><span class="tag lemon">Lemon Code</span> Mac app: you can choose your own Claude plan in the model menu. You sign in through your own Claude Code.</li>
+<li><span class="tag lemon">Lemon Code</span> Messages you send while the agent is working now wait in a queue and go out one at a time, as each turn finishes. Steer sends a queued message straight away, and you can remove one you no longer need.</li>
+</ul>
+</section>
+<section aria-labelledby="d-2026-10-21">
+<h2 id="d-2026-10-21">21 October 2026</h2>
+<ul class="entries">
+<li><span class="tag lemon">Lemon Code</span> Contact links on the website now go to hello@lemoncode.ai.</li>
+<li><span class="tag lemon">Lemon Code</span> Mac app: you can connect your ChatGPT plan from the home screen and during onboarding. Fixed an error that stopped some newer ChatGPT models from replying.</li>
+<li><span class="tag lemon">Lemon Code</span> If a cloud workspace hits a temporary problem while starting, it now recovers by itself, without a page refresh.</li>
+<li><span class="tag market">Specific Marketplace</span> New job: Software Engineering Fellowship (remote).</li>
+</ul>
+</section>
+<section aria-labelledby="d-2026-10-20">
+<h2 id="d-2026-10-20">20 October 2026</h2>
+<ul class="entries">
+<li><span class="tag lemon">Lemon Code</span> Mac app: you can run Lemon Code on your own ChatGPT Plus or Pro plan. Add it under Settings &gt; LLM and set it as your default.</li>
+<li><span class="tag market">Specific Marketplace</span> Coding audits now use an evaluation-only agreement, and updated contributor terms and data-use policy were published to match.</li>
+</ul>
+</section>
+<section aria-labelledby="d-2026-10-19">
+<h2 id="d-2026-10-19">19 October 2026</h2>
+<ul class="entries">
+<li><span class="tag market">Specific Marketplace</span> Coding audit: after you submit a codebase, a private results page shows its progress and then your results.</li>
+<li><span class="tag market">Specific Marketplace</span> Coding audit: your GitHub connection keeps working when you change which repositories it can see.</li>
+</ul>
+</section>
+<section aria-labelledby="d-2026-10-18">
+<h2 id="d-2026-10-18">18 October 2026</h2>
+<ul class="entries">
+<li><span class="tag lemon">Lemon Code</span> The home page now shows the apps Lemon Code connects to, with examples of what you can automate.</li>
+<li><span class="tag lemon">Lemon Code</span> The website and the app now start in the light color scheme. A dark palette you picked in the app is kept.</li>
+</ul>
+</section>
+<section aria-labelledby="d-2026-10-11">
+<h2 id="d-2026-10-11">11 October 2026</h2>
+<ul class="entries">
+<li><span class="tag market">Specific Marketplace</span> Job applications that pass the form&#x27;s checks are no longer turned down when you submit them: the form and our servers now check the same things.</li>
+</ul>
+</section>
+<section aria-labelledby="d-2026-10-05">
+<h2 id="d-2026-10-05">5 October 2026</h2>
+<ul class="entries">
+<li><span class="tag market">Specific Marketplace</span> New Korean language and voice jobs.</li>
+</ul>
+</section>
+<section aria-labelledby="d-2026-10-03">
+<h2 id="d-2026-10-03">3 October 2026</h2>
+<ul class="entries">
+<li><span class="tag market">Specific Marketplace</span> Voice uploads are more reliable: an upload that went through but looked failed now shows its real status, and a failed upload keeps your recording so you can try again.</li>
+<li><span class="tag market">Specific Marketplace</span> You can now log out from your Profile page.</li>
+</ul>
+</section>
+<section aria-labelledby="d-2026-10-02">
+<h2 id="d-2026-10-02">2 October 2026</h2>
+<ul class="entries">
+<li><span class="tag market">Specific Marketplace</span> You can now sign the contributor agreement on the website during onboarding, and pick up again if signing is interrupted.</li>
+<li><span class="tag market">Specific Marketplace</span> Voice-cloning tasks now guide you through each step: sign the agreements, give consent, test your microphone and room, record, play back, then submit.</li>
+<li><span class="tag market">Specific Marketplace</span> A new home page for contributors explains how projects, review and payouts work. There is also a link to join our Slack community.</li>
+<li><span class="tag market">Specific Marketplace</span> The Marketplace has a new white and orange look.</li>
+<li><span class="tag market">Specific Marketplace</span> Applying for voice tasks now takes one form instead of four, and you no longer record a sample first. Approved applicants are told their agreements will arrive by email.</li>
+<li><span class="tag market">Specific Marketplace</span> New job: Korean Transcription Expert.</li>
+</ul>
+</section>
+<footer class="muted">
+<p>This page lists notable changes that people using our products can see. It does not list every change, and it leaves out internal tools and security fixes.</p>
+<p>It starts with changes from 2 October 2026. Last updated 1 December 2026.</p>
+</footer>
+</main>
+</body>
+</html>
